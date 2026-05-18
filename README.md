@@ -19,7 +19,7 @@ The project involves analysis of biological data using Python, including:
 - Matplotlib
 
 ## Files Included
-- bioinformatics_assignment.ipynb
+- bioinformaticst.ipynb
 
 ## Results Summary
 - Total reads: 50  
